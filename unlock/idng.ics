@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unlock Pulse//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:IDNG token unlock
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:idng-20270128@unlockpulse
+DTSTAMP:20261206T003101Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:IDNG unlock: 57600.4% of circulating (Strong)
+DESCRIPTION:IDNGold (IDNG) unlocks 57600.4% of circulating supply. Details: https://billibo6.github.io/unlockpulse/unlock/idng.html
+URL:https://billibo6.github.io/unlockpulse/unlock/idng.html
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:IDNG unlock in 7 days
+END:VALARM
+END:VEVENT
+END:VCALENDAR

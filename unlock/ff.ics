@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unlock Pulse//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FF token unlock
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:ff-20270101@unlockpulse
+DTSTAMP:20261206T003101Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:FF unlock: 5.4% of circulating (Medium)
+DESCRIPTION:Falcon Finance (FF) unlocks 5.4% of circulating supply. Details: https://billibo6.github.io/unlockpulse/unlock/ff.html
+URL:https://billibo6.github.io/unlockpulse/unlock/ff.html
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:FF unlock in 7 days
+END:VALARM
+END:VEVENT
+END:VCALENDAR

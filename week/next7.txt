@@ -1,0 +1,13 @@
+Token unlocks, next 7 days (share of circulating supply):
+
+Dec 9  ADI 132%
+Dec 10  JCT 12%
+Dec 12  RAVE 114% · UB 12%
+
+Sizes, recipients, futures:
+https://billibo6.github.io/unlockpulse/week/
+
+Not financial advice.
+
+--- ALT ---
+Chart of token unlocks in the next 7 days, each sized as a percentage of circulating supply: Dec 9 ADI 132%; Dec 10 JCT 12%; Dec 12 RAVE 114%; Dec 12 UB 12%. Source: Unlock Pulse.

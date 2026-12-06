@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unlock Pulse//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:LISA token unlock
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:lisa-20261219@unlockpulse
+DTSTAMP:20261204T003102Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:LISA unlock: 12.5% of circulating (Strong)
+DESCRIPTION:AgentLISA (LISA) unlocks 12.5% of circulating supply. Details: https://billibo6.github.io/unlockpulse/unlock/lisa.html
+URL:https://billibo6.github.io/unlockpulse/unlock/lisa.html
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:LISA unlock in 7 days
+END:VALARM
+END:VEVENT
+END:VCALENDAR
