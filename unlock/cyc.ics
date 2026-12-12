@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unlock Pulse//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CYC token unlock
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:cyc-20270104@unlockpulse
+DTSTAMP:20261212T123101Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:CYC unlock: 11.5% of circulating (Strong)
+DESCRIPTION:Cycle Network (CYC) unlocks 11.5% of circulating supply. Details: https://billibo6.github.io/unlockpulse/unlock/cyc.html
+URL:https://billibo6.github.io/unlockpulse/unlock/cyc.html
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:CYC unlock in 7 days
+END:VALARM
+END:VEVENT
+END:VCALENDAR

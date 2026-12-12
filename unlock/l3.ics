@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unlock Pulse//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:L3 token unlock
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:l3-20261229@unlockpulse
+DTSTAMP:20261212T123101Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:L3 unlock: 4.5% of circulating (Small)
+DESCRIPTION:Layer3 (L3) unlocks 4.5% of circulating supply. Details: https://billibo6.github.io/unlockpulse/unlock/l3.html
+URL:https://billibo6.github.io/unlockpulse/unlock/l3.html
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:L3 unlock in 7 days
+END:VALARM
+END:VEVENT
+END:VCALENDAR

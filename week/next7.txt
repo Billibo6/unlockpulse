@@ -1,0 +1,14 @@
+Token unlocks, next 7 days (share of circulating supply):
+
+Dec 15  LIGHT 28% · VANA 18%
+Dec 16  ROLL 13% · GPS 14%
+Dec 17  RE 27% · APM 19% · ERA 16%
+Dec 18  BEE 14%
+
+Sizes, recipients, futures:
+https://billibo6.github.io/unlockpulse/week/
+
+Not financial advice.
+
+--- ALT ---
+Chart of token unlocks in the next 7 days, each sized as a percentage of circulating supply: Dec 15 LIGHT 28%; Dec 15 VANA 18%; Dec 16 ROLL 13%; Dec 16 GPS 14%; Dec 17 RE 27%; Dec 17 APM 19%; Dec 17 ERA 16%; Dec 18 BEE 14%. Source: Unlock Pulse.

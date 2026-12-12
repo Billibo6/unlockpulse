@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unlock Pulse//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TRADOOR token unlock
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:tradoor-20261228@unlockpulse
+DTSTAMP:20261212T123101Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:TRADOOR unlock: 4.5% of circulating (Small)
+DESCRIPTION:Tradoor (TRADOOR) unlocks 4.5% of circulating supply. Details: https://billibo6.github.io/unlockpulse/unlock/tradoor.html
+URL:https://billibo6.github.io/unlockpulse/unlock/tradoor.html
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:TRADOOR unlock in 7 days
+END:VALARM
+END:VEVENT
+END:VCALENDAR

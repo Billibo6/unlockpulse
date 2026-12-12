@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unlock Pulse//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:STRN token unlock
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:strn-20270108@unlockpulse
+DTSTAMP:20261212T123101Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:STRN unlock: 19.4% of circulating (Strong)
+DESCRIPTION:Saturn (STRN) unlocks 19.4% of circulating supply. Details: https://billibo6.github.io/unlockpulse/unlock/strn.html
+URL:https://billibo6.github.io/unlockpulse/unlock/strn.html
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:STRN unlock in 7 days
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unlock Pulse//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ESIM token unlock
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:esim-20270105@unlockpulse
+DTSTAMP:20261212T123101Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:ESIM unlock: 24.4% of circulating (Strong)
+DESCRIPTION:Depinsim (ESIM) unlocks 24.4% of circulating supply. Details: https://billibo6.github.io/unlockpulse/unlock/esim.html
+URL:https://billibo6.github.io/unlockpulse/unlock/esim.html
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:ESIM unlock in 7 days
+END:VALARM
+END:VEVENT
+END:VCALENDAR

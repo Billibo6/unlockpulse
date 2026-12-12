@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unlock Pulse//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:RNBW token unlock
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:rnbw-20270205@unlockpulse
+DTSTAMP:20261212T123101Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:RNBW unlock: 37.2% of circulating (Strong)
+DESCRIPTION:Rainbow (RNBW) unlocks 37.2% of circulating supply. Details: https://billibo6.github.io/unlockpulse/unlock/rnbw.html
+URL:https://billibo6.github.io/unlockpulse/unlock/rnbw.html
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:RNBW unlock in 7 days
+END:VALARM
+END:VEVENT
+END:VCALENDAR

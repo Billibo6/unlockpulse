@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unlock Pulse//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:WAL token unlock
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:wal-20270101@unlockpulse
+DTSTAMP:20261212T123101Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:WAL unlock: 2.0% of circulating (Small)
+DESCRIPTION:Walrus (WAL) unlocks 2.0% of circulating supply. Details: https://billibo6.github.io/unlockpulse/unlock/wal.html
+URL:https://billibo6.github.io/unlockpulse/unlock/wal.html
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:WAL unlock in 7 days
+END:VALARM
+END:VEVENT
+END:VCALENDAR
