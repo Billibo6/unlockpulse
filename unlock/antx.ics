@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unlock Pulse//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ANTX token unlock
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:antx-20270105@unlockpulse
+DTSTAMP:20261219T183101Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:ANTX unlock: 19.0% of circulating (Strong)
+DESCRIPTION:Ant (ANTX) unlocks 19.0% of circulating supply. Details: https://billibo6.github.io/unlockpulse/unlock/antx.html
+URL:https://billibo6.github.io/unlockpulse/unlock/antx.html
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:ANTX unlock in 7 days
+END:VALARM
+END:VEVENT
+END:VCALENDAR

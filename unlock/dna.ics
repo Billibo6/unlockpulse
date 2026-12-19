@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unlock Pulse//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:DNA token unlock
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:dna-20270116@unlockpulse
+DTSTAMP:20261219T183101Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:DNA unlock: 15.3% of circulating (Strong)
+DESCRIPTION:NeoSoul (DNA) unlocks 15.3% of circulating supply. Details: https://billibo6.github.io/unlockpulse/unlock/dna.html
+URL:https://billibo6.github.io/unlockpulse/unlock/dna.html
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:DNA unlock in 7 days
+END:VALARM
+END:VEVENT
+END:VCALENDAR

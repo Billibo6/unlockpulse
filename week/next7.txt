@@ -1,0 +1,13 @@
+Token unlocks, next 7 days (share of circulating supply):
+
+Dec 21  ARIA 11% · AXIS 11%
+Dec 23  BLESS 15%
+Dec 25  COAI 11% · H 13%
+
+Sizes, recipients, futures:
+https://billibo6.github.io/unlockpulse/week/
+
+Not financial advice.
+
+--- ALT ---
+Chart of token unlocks in the next 7 days, each sized as a percentage of circulating supply: Dec 21 ARIA 11%; Dec 21 AXIS 11%; Dec 23 BLESS 15%; Dec 25 COAI 11%; Dec 25 H 13%. Source: Unlock Pulse.

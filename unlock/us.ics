@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unlock Pulse//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:US token unlock
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:us-20261210@unlockpulse
+DTSTAMP:20261209T233101Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:US unlock: 46.8% of circulating (Strong)
+DESCRIPTION:Talus (US) unlocks 46.8% of circulating supply. Details: https://billibo6.github.io/unlockpulse/unlock/us.html
+URL:https://billibo6.github.io/unlockpulse/unlock/us.html
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:US unlock in 7 days
+END:VALARM
+END:VEVENT
+END:VCALENDAR
