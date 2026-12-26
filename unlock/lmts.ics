@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unlock Pulse//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:LMTS token unlock
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:lmts-20270123@unlockpulse
+DTSTAMP:20261226T193101Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:LMTS unlock: 4.9% of circulating (Small)
+DESCRIPTION:Limitless Exchange (LMTS) unlocks 4.9% of circulating supply. Details: https://billibo6.github.io/unlockpulse/unlock/lmts.html
+URL:https://billibo6.github.io/unlockpulse/unlock/lmts.html
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:LMTS unlock in 7 days
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unlock Pulse//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PUFFER token unlock
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:puffer-20270114@unlockpulse
+DTSTAMP:20261226T193101Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:PUFFER unlock: 3.7% of circulating (Small)
+DESCRIPTION:Puffer (PUFFER) unlocks 3.7% of circulating supply. Details: https://billibo6.github.io/unlockpulse/unlock/puffer.html
+URL:https://billibo6.github.io/unlockpulse/unlock/puffer.html
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:PUFFER unlock in 7 days
+END:VALARM
+END:VEVENT
+END:VCALENDAR

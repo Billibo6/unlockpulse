@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unlock Pulse//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:LAYER token unlock
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:layer-20270116@unlockpulse
+DTSTAMP:20261226T193101Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:LAYER unlock: 7.4% of circulating (Medium)
+DESCRIPTION:Solayer (LAYER) unlocks 7.4% of circulating supply. Details: https://billibo6.github.io/unlockpulse/unlock/layer.html
+URL:https://billibo6.github.io/unlockpulse/unlock/layer.html
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:LAYER unlock in 7 days
+END:VALARM
+END:VEVENT
+END:VCALENDAR

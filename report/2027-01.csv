@@ -1,0 +1,157 @@
+date_utc,symbol,name,strength,share_of_circulating_pct,share_of_total_supply_pct,value_usd,type,recipients,futures,page
+2027-01-01 00:00,MAGMA,Magma Finance,medium,7.79,2.389,4791287,linear,Ecosystem incentives; Team/Advisors/Contractors; Private Sale investor,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/magma.html
+2027-01-01 00:00,PYBOBO,Capybobo,small,3.91,1.939,743869,linear,Team; Ecosystem; Treasury,KuCoin,https://billibo6.github.io/unlockpulse/unlock/pybobo.html
+2027-01-01 00:00,BOX,DeBox,small,2.19,1.134,190376,linear,Ecosystem Incentives; Team; Foundation,—,https://billibo6.github.io/unlockpulse/unlock/box.html
+2027-01-01 00:00,PLAY,PlaysOut,medium,6.07,1.514,661810,linear,PlaySolana Contributors; PlaySolana SuperHUB; PlaySolana Community; PlaySolana Investors; PlaySolana Treasury; PlaySolana Labs,Binance,https://billibo6.github.io/unlockpulse/unlock/play.html
+2027-01-01 00:00,YALA,Yala,strong,18.11,5.474,3390793,linear,Investors; Team; Foundation  / Treasury; Ecosystem  / Community; Marketing,Binance,https://billibo6.github.io/unlockpulse/unlock/yala.html
+2027-01-01 00:00,WAL,Walrus,small,1.99,1.083,1028476,linear,Early contributors; Community reserve; Subsidies; Mysten Labs,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/wal.html
+2027-01-01 00:00,TRUTH,Swarm Network,medium,7.57,1.578,733872,linear,Agent Licenses 3; Seed; Community Reserve 2; DAO Treasury; Ecosystem & Incubation 2,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/truth.html
+2027-01-01 00:00,FOREST,Forest Protocol,strong,12.82,1.705,399128,linear,Investors; Ecosystem; Staking,—,https://billibo6.github.io/unlockpulse/unlock/forest.html
+2027-01-01 00:00,AGT,Alaya Governance Token,small,2.77,1.808,3450504,linear,Private Round; Seed Round; Ecosystem Fund; Team; Community Treasury; KOL Round 2,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/agt.html
+2027-01-01 00:00,FF,Falcon Finance,medium,5.42,2.031,8167229,linear,Ecosystems; Foundation; Team; Investors,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/ff.html
+2027-01-01 00:00,MAV,Maverick Protocol,small,4.44,2.77,314643,linear,Investors; Advisors ; Team; Liquidity Mining and Airdrops; Public Goods Fund; Foundation / Treasury,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/mav.html
+2027-01-01 00:00,FUN,Sport.Fun,medium,6.56,2.481,222876,linear,Community Incentives; Investors; Team; Reserve,Binance,https://billibo6.github.io/unlockpulse/unlock/fun.html
+2027-01-01 00:00,KITE,Kite,small,3.7,1.104,6935519,linear,Ecosystem Growth; Modules,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/kite.html
+2027-01-01 06:56,ZETA,Zetachain,small,2.53,2.11,976149,cliff,,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/zeta.html
+2027-01-01 08:00,BEAT,Audiera,medium,5.89,2.21,965008,linear,Community; Further Users Airdrop; Advisors & Angels; Foundation; Team,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/beat.html
+2027-01-01 10:07,XDC,Xdc Network,small,4.78,3.04,20452702,cliff,,KuCoin,https://billibo6.github.io/unlockpulse/unlock/xdc.html
+2027-01-02 00:00,OPN,Opinion,medium,5.49,1.036,232794,linear,Foundation; Ecosystem,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/opn.html
+2027-01-02 00:00,AIO,OLAXBT,strong,11.47,2.641,566003,linear,Ecosystem incentives; Team/Advisors/Contractors; Private Sale investor; Treasury; Marketing/Operations,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/aio.html
+2027-01-02 00:00,Q,Quack AI,small,3.71,1.903,4590567,linear,Community; Investors  & Advisor; Core Team; Treasury,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/q.html
+2027-01-02 08:00,BTW,Bitway,small,3.26,1.016,82529229,linear,Community; Ecosystem,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/btw.html
+2027-01-02 13:00,2Z,DoubleZero,small,3.91,1.357,1830587,linear,Jump Crypto; Malbec Labs; Institutions; Team; Contributors; Builders,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/2z.html
+2027-01-03 00:00,STO,StakeStone,medium,9.48,2.135,350686,linear,Investor; Team; Community; Foundation; Ecosystem and Treasury,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/sto.html
+2027-01-04 00:00,AI,Sleepless AI,small,2.59,1.706,169493,linear,Long-term Treasury Fund; Short-term Growth Fund; Investors; Team,Binance,https://billibo6.github.io/unlockpulse/unlock/ai.html
+2027-01-04 00:00,LA,Lagrange,medium,7.79,2.555,837865,linear,Early Contributors; Community and Ecosystem; Series A; Seed Round,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/la.html
+2027-01-04 11:00,CYC,Cycle Network,strong,11.54,1.774,535623,linear,Investor; Treasury; Team and Advisor; Staking & Share Security Rewards,—,https://billibo6.github.io/unlockpulse/unlock/cyc.html
+2027-01-04 20:00,MMT,Momentum,medium,6.03,1.23,1776053,linear,Community Growth; Early Backers; Ecosystem,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/mmt.html
+2027-01-05 00:00,ESIM,Depinsim,strong,24.44,3.287,453003,linear,Foundation & Grants; Community & Airdrops; Team; Ecosystem Development; Strategic Investors; Marketing & Partnerships,—,https://billibo6.github.io/unlockpulse/unlock/esim.html
+2027-01-05 00:00,ANTX,Ant,strong,18.96,1.84,0,cliff,,—,https://billibo6.github.io/unlockpulse/unlock/antx.html
+2027-01-05 09:00,AIN,Infinity Ground,medium,5.56,1.774,1124720,linear,Partners & Creators; Private Sales; Treasury; Community; Team; Advisors,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/ain.html
+2027-01-05 16:00,POWER,Power Protocol,medium,9.56,2.008,2795585,linear,Network Incentives; Investors; DAO Treasury; Team; Reserve; Ecosystem,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/power.html
+2027-01-06 00:00,BERA,Berachain,small,3.47,2.338,902287,linear,Private Investors; Early Contributors; Community; Ecosystem Incentives; Airdrops,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/bera.html
+2027-01-06 00:00,BREV,Brevis,medium,7.29,1.821,1190840,linear,Ecosystem Development; Community Incentives,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/brev.html
+2027-01-06 00:00,UAI,UnifAI Network,small,4.35,1.603,463541,linear,Treasury; Protocol ; Team/Advisors; Community-2; Marketing/Operations-2,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/uai.html
+2027-01-06 08:00,MYX,MYX Finance,small,3.51,1.562,428511,linear,Team/Advisors/Contractors; Private Sale investor,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/myx.html
+2027-01-06 12:00,F,SynFutures,small,3.65,1.997,388476,linear,Backers & Advisors; Foundation Treasury; Community; Core Contributors; Protocol Development,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/f.html
+2027-01-07 00:00,X,TaleX,medium,5.58,3.333,456807,linear,Investor; Team; Advisor; Ecosystem 2,—,https://billibo6.github.io/unlockpulse/unlock/x.html
+2027-01-07 00:00,SAGA,Saga,small,2.49,1.039,124287,linear,Core Contributors; Investors,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/saga.html
+2027-01-07 10:00,ZTC,ZenChain,medium,5.26,1.395,156505,linear,Validator / Rewards Reserve; Ecosystem; Foundation / Treasury,—,https://billibo6.github.io/unlockpulse/unlock/ztc.html
+2027-01-07 16:17,STABLE,Stable,small,4.85,1.39,17555700,cliff,,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/stable.html
+2027-01-08 00:00,XTER,Xterio,strong,18.92,4.453,206959,linear,Community; Ecosystem; Private Investors; Team and Advisors; Marketing; Treasury,—,https://billibo6.github.io/unlockpulse/unlock/xter.html
+2027-01-08 00:00,TNSR,Tensor,small,3.36,2.257,230823,linear,Community; Core Contributors; Investors & Advisors,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/tnsr.html
+2027-01-08 00:00,STRN,Saturn,strong,19.35,3.0,0,cliff,,—,https://billibo6.github.io/unlockpulse/unlock/strn.html
+2027-01-08 09:00,KGEN,KGeN,medium,9.21,2.503,1514423,linear,"Team & Advisors; Purchasers; Community (Rewards, Ecosystem & Oracles' Allocation); Treasury","KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/kgen.html
+2027-01-08 13:00,OPEN,OpenLedger,medium,5.24,1.866,1469704,linear,Community & Ecosystem; Investors; Team,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/open.html
+2027-01-09 00:00,WNDR,Wonderman Nation,strong,130.85,3.72,151941,linear,Play to Earn; Ecosystem Fund; Team; Staking Rewards; Advisors,—,https://billibo6.github.io/unlockpulse/unlock/wndr.html
+2027-01-09 00:00,MOVE,Movement,small,3.24,1.618,780884,linear,Early Backers; Ecosystem & Community; Early Contributors; Foundation,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/move.html
+2027-01-09 12:00,ADI,ADI,strong,132.17,1.144,79251093,linear,Community Fund; Treasury Reserves; Private Investors; Team; Partnerships,—,https://billibo6.github.io/unlockpulse/unlock/adi.html
+2027-01-09 15:47,AGI,Delysium,small,1.25,1.15,0,cliff,,—,https://billibo6.github.io/unlockpulse/unlock/agi.html
+2027-01-10 00:00,FHE,Mind Network,small,2.14,1.171,232373,linear,Investors; Team; Community; Treasury; Advisors,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/fhe.html
+2027-01-10 00:00,JCT,Janction,strong,10.42,2.574,996067,linear,Ecosystem; Foundation; Investors; Advisors,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/jct.html
+2027-01-10 00:01,ALLO,Allora,strong,13.05,2.617,4533848,linear,Network Emissions; Series A1 + A2; Team; Foundation; Ecosystem & Partnerships; Seed,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/allo.html
+2027-01-10 08:00,CARV,CARV,medium,6.43,4.853,1023179,linear,Team/Advisors/Contractors; Private Sale Investors; Community; Nodes,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/carv.html
+2027-01-10 12:00,RAIN,Rain,small,3.42,2.137,38249464,linear,"Marketing &
+Development Fund 2; Contributors,
+Advisors & Strategic
+Partners; Team",—,https://billibo6.github.io/unlockpulse/unlock/rain.html
+2027-01-11 00:00,HOLO,Holoworld AI,small,3.7,1.627,1109051,linear,Foundation; Inverstor; Community Growth; Team; Advisors,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/holo.html
+2027-01-11 00:00,IDOL,MEET48,medium,9.57,2.087,2759781,linear,Community; Team; Ecosystem; Strategic Funding; Private Funding; Advisor,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/idol.html
+2027-01-12 00:00,RAVE,RaveDAO,small,4.55,1.342,751013,linear,Team; Ecosystem; Foundation / Grant & Impact Pool; Early Supporter,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/rave.html
+2027-01-12 00:00,WAI,World3,medium,6.33,2.22,107819,linear,AI Agent Ecosystem; Early Backer; Core Contributors,—,https://billibo6.github.io/unlockpulse/unlock/wai.html
+2027-01-12 00:00,UB,Unibase,strong,19.24,3.125,22077404,linear,Community; Treasury; Core Contributors and Advisors; Ecosystem,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/ub.html
+2027-01-12 00:00,LAVA,Lava Network,medium,7.6,2.108,201629,linear,Token holders Vesting; Foundation Vesting,—,https://billibo6.github.io/unlockpulse/unlock/lava.html
+2027-01-13 00:00,CHECK,Checkmate,medium,5.86,2.806,115197,linear,Player Rewards; Investors; Ecosystem & Treasury; Team; Advisors,—,https://billibo6.github.io/unlockpulse/unlock/check.html
+2027-01-13 00:00,SHELL,MyShell,small,3.31,1.622,431052,linear,Private Sale; Community Incentive; Team; Ecosystem and Treasury; Advisors,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/shell.html
+2027-01-13 17:41,AGT,Alaya Ai,small,1.66,1.19,2259572,cliff,,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/agt.html
+2027-01-14 00:00,C,Chainbase,medium,5.13,2.478,1281204,linear,Ecosystem & Community; Early Backers; Core Contributors; Worker Incentives,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/c.html
+2027-01-14 00:00,CLO,Yei Finance,medium,10.01,2.583,1130346,linear,Ecosystem; Team; Treasury; Investors; Advisors,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/clo.html
+2027-01-14 11:22,CONX,Connex,small,1.34,1.32,0,cliff,,—,https://billibo6.github.io/unlockpulse/unlock/conx.html
+2027-01-14 12:00,PUFFER,Puffer,small,3.67,2.277,352476,linear,"Investors; Ecosystem, Community, and Others; Team and Advisors",Binance,https://billibo6.github.io/unlockpulse/unlock/puffer.html
+2027-01-15 00:00,STRK,Starknet,small,2.02,1.598,9853777,linear,Early Contributors; Investors; StarkWare,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/strk.html
+2027-01-15 00:00,TA,Trusta.AI,medium,5.62,2.498,2144139,linear,Seed Investor; Team; Foundation; Community Incentive; Marketing and Partnership; Strategic Investor,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/ta.html
+2027-01-15 00:00,SEI,Sei,small,1.51,1.199,3639177,linear,Private Sale Investors; Team (Years 2-4); Staking Rewards; Strategic Allocation,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/sei.html
+2027-01-15 00:00,SIGN,Sign,strong,23.45,6.667,5435074,cliff,Private Investors; Core Team,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/sign.html
+2027-01-15 00:00,TCOM,TCOM Global,strong,25.96,2.196,185199,linear,Ecosystem incentives; Investor; Treasury; Advisors,—,https://billibo6.github.io/unlockpulse/unlock/tcom.html
+2027-01-15 00:00,LIGHT,Bitlight,strong,27.91,2.861,3003898,linear,Ecosystem; Private Investors; Team; Protocol  Development; Foundation Treasury; Advisor,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/light.html
+2027-01-15 00:00,EDEN,OpenEden,small,3.82,1.534,801622,linear,Team & Advisors; Investors,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/eden.html
+2027-01-15 00:00,P,PoP Planet,strong,14.11,1.976,162001,linear,Team; Private rounds; Mining,—,https://billibo6.github.io/unlockpulse/unlock/p.html
+2027-01-15 00:00,RECALL,Recall,strong,13.28,2.708,423253,linear,Early Investors; Founding Contributors; Community and Ecosystem; Recall Foundation,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/recall.html
+2027-01-15 00:00,VANA,Vana,small,4.13,1.034,778973,linear,Investors; Team; Ecosystem; Community,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/vana.html
+2027-01-16 00:00,ROLL,RollX,strong,16.13,2.5,1215898,cliff,Community Future Emissions; Foundation Treasury; Ecosystem; Team,—,https://billibo6.github.io/unlockpulse/unlock/roll.html
+2027-01-16 00:00,LAYER,Solayer,medium,7.45,3.809,1329240,linear,Ecosystem & Community; Foundation; Investors; Core Team & Advisors,Binance,https://billibo6.github.io/unlockpulse/unlock/layer.html
+2027-01-16 07:00,GPS,GoPlus Security,small,2.75,1.664,1169855,linear,Investor; Team; Advisor,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/gps.html
+2027-01-16 08:00,DNA,NeoSoul,strong,15.26,1.374,1902478,linear,Marketing; Airdrop,—,https://billibo6.github.io/unlockpulse/unlock/dna.html
+2027-01-17 00:00,DBR,deBridge,strong,33.35,6.42,9269375,linear,Ecosystem; Core contributors; Strategic partners; Community; Foundation; Validators,—,https://billibo6.github.io/unlockpulse/unlock/dbr.html
+2027-01-17 00:00,APM,apM Fashion,strong,18.83,1.694,330950,linear,Rewards; Genesis Allocation; Ecosystem & Network Growth,—,https://billibo6.github.io/unlockpulse/unlock/apm.html
+2027-01-17 00:00,BANK,Lorenzo Protocol,medium,5.04,1.939,521620,linear,Investors; Rewards; Team; Ecosystem & Development; Treasury; Advisors,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/bank.html
+2027-01-17 00:00,ZBT,ZEROBASE,medium,5.04,1.627,940749,linear,Node Stake; Team & Advisors; Early Investors; Community Round,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/zbt.html
+2027-01-17 00:00,CRO,Cronos,small,2.19,1.167,38092482,linear,Treasury,KuCoin,https://billibo6.github.io/unlockpulse/unlock/cro.html
+2027-01-17 09:00,SOLV,Solv Protocol,medium,6.27,3.835,1313010,linear,Community Rewards&DAO Treasury; Private Sale investor; Team/Advisors/Contractors; Ecosystem incentives; Business Development,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/solv.html
+2027-01-17 13:30,ERA,Caldera,strong,15.69,2.33,1110481,linear,Early Backers + Core Team; Community Treasury; Foundation; R&D,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/era.html
+2027-01-18 00:00,ACE,Fusionist,small,2.04,1.655,149585,linear,Investors; Incentive Pool; Team; Treasury/Reserve,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/ace.html
+2027-01-18 00:00,LUMIA,Lumia,small,2.24,1.722,134177,linear,Node Emissions; Ecosystem Emissions,Binance,https://billibo6.github.io/unlockpulse/unlock/lumia.html
+2027-01-18 00:00,ONDO,Ondo,strong,35.12,17.101,263532300,linear,Ecosystem Growth; Protocol Development; Private Sales,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/ondo.html
+2027-01-18 00:00,MANTA,Manta Network,small,2.86,1.381,422804,linear,Private Investors; Ecosystem / Community; Team; Foundation Treasury; Strategic Investors; Institution Investors,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/manta.html
+2027-01-18 00:00,BARD,Lombard,medium,5.15,2.281,1858642,linear,Core Contributors; Ecosystem Development; Early Investors; Liquid Bitcoin Foundation,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/bard.html
+2027-01-18 00:00,BEE,DAOBase,strong,14.13,2.404,503490,linear,Team; Treasury; Ecosystem incentives; Marketing/Operations; Seed Round; Advisors,—,https://billibo6.github.io/unlockpulse/unlock/bee.html
+2027-01-18 08:00,AIA,DeAgentAI,strong,14.75,2.788,1034414,linear,Community; Investors; Community Airdrop (linear); Team; Ecosystem (linear); Advisors,Binance,https://billibo6.github.io/unlockpulse/unlock/aia.html
+2027-01-19 00:00,BAS,BAS,medium,10.17,2.542,2742219,linear,Community; Team; Investors; Ecosystem,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/bas.html
+2027-01-19 00:00,PIXEL,Pixels,small,2.47,1.787,223952,linear,Ecosystem Rewards; Private Sale; Treasury; Team; Advisors,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/pixel.html
+2027-01-19 00:00,ZEST,Zest Protocol,strong,13.55,1.978,2320180,linear,Liquidity provisioning; Treasury,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/zest.html
+2027-01-19 00:00,MERL,Merlin Chain,small,2.53,1.819,990008,linear,Ecosystem; Private Sale B; Community; Team; Advisors,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/merl.html
+2027-01-19 00:00,ANTX,Ant,strong,18.53,2.14,0,cliff,,—,https://billibo6.github.io/unlockpulse/unlock/antx.html
+2027-01-19 06:00,MWXT,MWX Token,strong,10.67,1.792,166110,linear,Team & Founder; Private Investor; Seed Investor; Advisor,—,https://billibo6.github.io/unlockpulse/unlock/mwxt.html
+2027-01-19 12:00,ZKP,zkPass,medium,5.99,2.002,455297,linear,Early Investors; Community; DAO Treasury,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/zkp.html
+2027-01-20 00:00,ZRO,LayerZero,small,4.01,3.261,20284097,linear,Strategic Partners; Core Contributors; Community ; Tokens Repurchased,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/zro.html
+2027-01-20 00:00,KAITO,KAITO,medium,7.5,1.81,2022189,linear,Ecosystem & Network Growth; Core Contributors; Early Backers; Foundation,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/kaito.html
+2027-01-20 00:00,HTM,Hatom,strong,13.08,2.179,146680,linear,Team; Equity Investors; Ecosystem; Advisors,—,https://billibo6.github.io/unlockpulse/unlock/htm.html
+2027-01-20 00:00,ACU,Acurast,medium,6.62,3.115,2683760,linear,Community Treasury; Team and Advisors; Operational Funds; 5% Yearly Inflation (without deduction of compute burn); Early Backers; Community Activation,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/acu.html
+2027-01-20 08:00,ELSA,HeyElsa,strong,41.11,10.509,9086196,linear,Seed; Pre seed,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/elsa.html
+2027-01-20 10:00,CATI,Catizen,small,1.86,1.052,497818,linear,Team; Treasury; Investors; Advisors,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/cati.html
+2027-01-21 00:00,REPPO,Reppo,small,2.38,1.099,198371,linear,Ecosystem; Private Investors; Echo Community; Open Source Contributors - Pre TGE,—,https://billibo6.github.io/unlockpulse/unlock/reppo.html
+2027-01-21 00:00,GWEI,ETHGas,strong,42.1,7.368,12479105,linear,Investors; Team; Advisors; Ecosystem; Community,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/gwei.html
+2027-01-21 00:00,PLUME,Plume,small,2.93,2.121,1883121,linear,Community & Ecosystem; Early Backers; Core Contributors; Treasury,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/plume.html
+2027-01-21 00:00,ARIA,AriaAI,small,4.62,2.034,3228728,linear,Community & Airdrop; Team/Advisors/Contractors; Ecosystem incentives,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/aria.html
+2027-01-21 07:00,MAMO,Mamo,small,4.3,2.745,113078,linear,Marketing/Operations; Treasury; Team/Advisors/Contractors,—,https://billibo6.github.io/unlockpulse/unlock/mamo.html
+2027-01-21 11:00,AXIS,Axis Robotics,strong,20.39,4.184,2899141,cliff,Contributor Rewards; Ecosystem,—,https://billibo6.github.io/unlockpulse/unlock/axis.html
+2027-01-22 00:00,SCR,Scroll,medium,9.47,1.799,292074,linear,Core Contributors; Investors; Ecosystem & Growth (other); Scroll DAO Treasury; Scroll Foundation Treasury,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/scr.html
+2027-01-22 00:00,RWA,Allo,strong,15.25,2.744,153339,linear,Ecosystem Wallet; Development Wallet; Seed Round Wallet; Team; Treasury Wallet; Private Round Wallet,—,https://billibo6.github.io/unlockpulse/unlock/rwa.html
+2027-01-22 00:00,MBG,MultiBank Group,medium,6.42,2.113,2146278,linear,Ecosystem; MultiBank Reserve; Team,—,https://billibo6.github.io/unlockpulse/unlock/mbg.html
+2027-01-22 07:00,XPIN,XPIN Network,medium,6.28,3.016,2042992,linear,Strategic Partners & Backers; Team & Advisors; Ecosystem Incentives; Foundation,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/xpin.html
+2027-01-22 13:00,RIVER,River,small,3.42,1.411,1733932,linear,Investors; Team; Ecosystem  Incentive; Advisor,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/river.html
+2027-01-22 13:15,APR,Apriori,strong,12.06,5.63,1281951,cliff,,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/apr.html
+2027-01-22 14:44,HYPER,Hyperlane,small,2.86,1.385,438546,linear,Core Contributors; Investors; Foundation;  Future Staking Emissions,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/hyper.html
+2027-01-23 00:00,XNY,XnY,medium,5.43,1.975,684946,linear,Investors; Team; Ecosystem Incentives — Strategic; Node Incentives; Protocol Development; Advisor Incentives,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/xny.html
+2027-01-23 00:00,ANIME,Animecoin,small,2.36,1.305,265383,linear,Team and Advisors; Foundation; Community; Company,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/anime.html
+2027-01-23 00:00,ZYLO,Zylo Ecosystem,strong,63.24,6.083,1381789,linear,Pre-Sale; Marketing & Community 2; Play-to-Earn; Early Bird Sale; Treasury; Advisors,—,https://billibo6.github.io/unlockpulse/unlock/zylo.html
+2027-01-23 00:00,SLX,Solstice,small,4.2,2.138,474080,linear,Community; Strategic TVL Partners; Foundation,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/slx.html
+2027-01-23 12:00,AVAIL,Avail,medium,5.96,2.202,293088,linear,Ecosystem Development; Investors; Community And Research; Core Contributors,—,https://billibo6.github.io/unlockpulse/unlock/avail.html
+2027-01-23 13:15,LMTS,Limitless Exchange,small,4.85,2.025,0,cliff,Investors; Treasury; Team; Advisers,—,https://billibo6.github.io/unlockpulse/unlock/lmts.html
+2027-01-24 00:00,SPACE,Spacecoin,small,3.64,1.215,733480,linear,Ecosystem; Marketing; Operation; Dev; VPN Rewards,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/space.html
+2027-01-24 00:00,MON,Monad,small,4.21,0.998,10067518,linear,Team/Advisors/Contractors; Private Sale investor; Estimated Validator / Emission Rewards; Category Labs Treasury,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/mon.html
+2027-01-24 00:00,ON,Orochi Network,strong,14.42,2.83,2017540,linear,Foundation/Treasury; Team; Ecosystem; Protocol Development,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/on.html
+2027-01-24 00:00,AT,APRO,medium,5.0,1.667,885067,linear,Investors; Staking Rewards; Ecosystem Fund,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/at.html
+2027-01-24 09:00,NEWT,Newton Protocol,medium,5.19,1.913,552240,linear,Core Contributors; Early Backers; Onchain Ecosystem Growth Fund; Onchain Ecosystem Development Fund; Network Rewards; Onchain Foundation Treasury,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/newt.html
+2027-01-24 10:00,ASP,Aspecta,medium,7.37,3.582,277337,linear,Foundation; Backers; Ecosystem & Community Growth; Early Contributors; Liquidity,—,https://billibo6.github.io/unlockpulse/unlock/asp.html
+2027-01-24 13:00,NIL,Nillion,small,3.44,1.925,677508,linear,Ecosystem and R&D; Early Backers; Core Contributors; Protocol Development; Community,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/nil.html
+2027-01-25 00:00,WCT,WalletConnect Token,small,3.63,1.901,432209,linear,WalletConnect Foundation; Rewards ; Team; Backers; Ecosystem/Community; Protocol Development,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/wct.html
+2027-01-25 00:00,ALT,Altlayer,small,2.41,1.953,763074,linear,Investors; Treasury; Protocol Development; Team; Ecosystem & Community; Advisors,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/alt.html
+2027-01-25 07:00,COAI,ChainOpera AI,strong,10.76,2.023,3332400,linear,Core Team and Contributors; Ecosystem Development; Early Backers & Investors; Community Incentives; Advisor,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/coai.html
+2027-01-25 09:00,H,Humanity,strong,11.1,2.665,1056016,linear,Team; Investors; Ecosystem; Identity Verification Rewards; Human Institute Reserve; Foundation Treasury,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/h.html
+2027-01-25 10:00,TAKE,OVERTAKE,small,4.71,2.032,1013786,linear,Investor; Community Reward; Team; Ecosystem Operation and Liquidity; Marketing and Partnership,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/take.html
+2027-01-25 11:00,PRL,Perle,medium,5.91,1.034,575911,linear,Community; Ecosystem,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/prl.html
+2027-01-25 13:00,XPL,Plasma,small,4.37,2.278,5465084,linear,Ecosystem incentives; Team; Investors,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/xpl.html
+2027-01-26 00:00,FOGO,Fogo,small,2.0,1.147,151737,linear,Core Contributors; Institutional Investors; Community Ownership,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/fogo.html
+2027-01-26 12:00,MIRA,Mira,medium,6.14,2.342,591212,linear,Private Sale investor; Team/Advisors/Contractors; Ecosystem incentives; Treasury; Masternodes/Staking,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/mira.html
+2027-01-27 02:46,KNTQ,Kinetiq,small,4.08,1.29,0,cliff,,—,https://billibo6.github.io/unlockpulse/unlock/kntq.html
+2027-01-27 11:52,RESOLV,Resolv,medium,5.63,3.357,259496,cliff,Ecosystem & Community; Investors; Team & Contributors,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/resolv.html
+2027-01-28 04:10,B2,B2 Buzz,small,2.99,1.51,1493156,cliff,,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/b2.html
+2027-01-29 02:31,L3,Layer3,small,4.32,1.36,0,cliff,,—,https://billibo6.github.io/unlockpulse/unlock/l3.html
+2027-01-29 04:25,FF,Falcon Finance,small,3.24,1.28,5146880,cliff,,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/ff.html
+2027-01-29 10:13,ZORA,Zora Protocol,small,2.71,1.67,640946,cliff,,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/zora.html
+2027-01-30 09:00,LUX,Luxxcoin,strong,63.1,1.444,448127,linear,Hero Rewards Reserve ; Creators & Ecosystem Treasury,—,https://billibo6.github.io/unlockpulse/unlock/lux.html
+2027-01-30 20:42,EIGEN,Eigencloud,small,3.62,2.31,2554508,cliff,,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/eigen.html
+2027-01-31 00:00,QAIT,QAIT,strong,92.5,4.625,203546,cliff,Protocol Development 03; Ecosystem and Community 04; Foundation and Treasury 04,—,https://billibo6.github.io/unlockpulse/unlock/qait.html
+2027-01-31 17:25,ZETA,Zetachain,small,1.21,1.04,481135,cliff,,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/zeta.html
+2027-01-31 19:19,GUN,Gunz,medium,5.48,2.711,291564,cliff,Private B; Private A; Treasury; Advisors; GUNZ Foundation,"KuCoin, Binance",https://billibo6.github.io/unlockpulse/unlock/gun.html

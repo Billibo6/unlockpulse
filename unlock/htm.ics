@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unlock Pulse//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:HTM token unlock
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:htm-20270120@unlockpulse
+DTSTAMP:20261226T193101Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:HTM unlock: 13.1% of circulating (Strong)
+DESCRIPTION:Hatom (HTM) unlocks 13.1% of circulating supply. Details: https://billibo6.github.io/unlockpulse/unlock/htm.html
+URL:https://billibo6.github.io/unlockpulse/unlock/htm.html
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:HTM unlock in 7 days
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unlock Pulse//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:GEOD token unlock
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:geod-20261220@unlockpulse
+DTSTAMP:20261219T233101Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:GEOD unlock: 2.4% of circulating (Small)
+DESCRIPTION:GEODNET (GEOD) unlocks 2.4% of circulating supply. Details: https://billibo6.github.io/unlockpulse/unlock/geod.html
+URL:https://billibo6.github.io/unlockpulse/unlock/geod.html
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:GEOD unlock in 7 days
+END:VALARM
+END:VEVENT
+END:VCALENDAR
