@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unlock Pulse//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:GGP token unlock
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:ggp-20270127@unlockpulse
+DTSTAMP:20270102T203101Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:GGP unlock: 6.9% of circulating (Medium)
+DESCRIPTION:Hypha (GGP) unlocks 6.9% of circulating supply. Details: https://billibo6.github.io/unlockpulse/unlock/ggp.html
+URL:https://billibo6.github.io/unlockpulse/unlock/ggp.html
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:GGP unlock in 7 days
+END:VALARM
+END:VEVENT
+END:VCALENDAR

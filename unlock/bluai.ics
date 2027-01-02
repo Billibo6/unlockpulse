@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unlock Pulse//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BLUAI token unlock
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:bluai-20270121@unlockpulse
+DTSTAMP:20270102T203101Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:BLUAI unlock: 17.0% of circulating (Strong)
+DESCRIPTION:Bluwhale (BLUAI) unlocks 17.0% of circulating supply. Details: https://billibo6.github.io/unlockpulse/unlock/bluai.html
+URL:https://billibo6.github.io/unlockpulse/unlock/bluai.html
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:BLUAI unlock in 7 days
+END:VALARM
+END:VEVENT
+END:VCALENDAR
